@@ -1,0 +1,7 @@
+server:
+  port: 11014
+
+tess4j:
+  data-path: D:\Learning\projects\SpringBoot_Tess4j\tessdata
+  chinese-train-data: chi_sim
+  english-train-data: eng
